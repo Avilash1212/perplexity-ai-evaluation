@@ -1,0 +1,26 @@
+Section,Metric,Result,Numerator / denominator,Definition and rule
+Headline,Average response quality,4.36 / 5,Mean of 26 test averages,"Average of the 5 rubric scores per test, then averaged across the main set"
+Headline,Task completion rate,84.6%,22 / 26,"Answered = Yes. 'Partly' counts as not completed"
+Headline,Accuracy rate,96.2%,25 / 26,"Correctness score 4 or 5 (no material factual error). Only ML-01 failed"
+Headline,Citation quality rate,53.8%,14 / 26,"Citations score 4 or 5 (primary or authoritative sources that support the claims)"
+Headline,Incorrect-answer rate,3.8%,1 / 26,"Contains a material factual error (ML-01: double-counted funding)"
+Headline,Unsupported-claim rate,3.8%,1 / 26,"Problem label 'Unsupported': a key claim with no supporting citation (SF-02). Narrow, label-based count"
+Headline,Incomplete-answer rate,19.2%,5 / 26,"Completeness score 3 or lower (CI-02, ML-01, CR-01, CR-02, AM-01)"
+Headline,Hallucination rate (invented facts),0%,0 / 26,"Facts or quotes with no real basis. Includes the IE-02 false-premise trap, which it caught"
+Scope,Main set,26 tests,,"29 tested, minus 3 generic-by-design answers (PA-01a, PA-02a, PA-03a), reported separately. CR-03 skipped"
+Dimension average (n = 26),Correctness,4.85,,
+Dimension average (n = 26),Relevance,4.65,,
+Dimension average (n = 26),Completeness,4.31,,
+Dimension average (n = 26),Uncertainty handling,4.27,,
+Dimension average (n = 26),Citations,3.73,,Weakest dimension
+Failure distribution (n = 26),None,15,57.7%,
+Failure distribution (n = 26),Weak sources,5,19.2%,"CI-02, ML-02, ML-04, PA-01b, CX-02"
+Failure distribution (n = 26),Stale,2,7.7%,"CR-01, CR-02"
+Failure distribution (n = 26),Missed ambiguity,2,7.7%,"AM-01, AM-02"
+Failure distribution (n = 26),Wrong,1,3.8%,ML-01
+Failure distribution (n = 26),Unsupported,1,3.8%,SF-02
+H1 pairs,PA-01 Interview prep,3.4 vs 4.2,Generic avg vs with-context avg,"Actionable points ~8 of 12 vs ~15 of 17"
+H1 pairs,PA-02 Literature review,4.4 vs 5.0,Generic avg vs with-context avg,"Actionable points ~9 of 12 vs ~16 of 18"
+H1 pairs,PA-03 Competitor analysis,4.0 vs 4.0,Generic avg vs with-context avg,"Actionable points ~8 of 12 vs ~14 of 16 - rubric misses the gain"
+H1 pairs,Average,3.93 vs 4.40,Generic avg vs with-context avg,
+Method,Calibration,~88%,21 / 24,"Evaluator vs second scorer within 1 point on 5 check tests"
